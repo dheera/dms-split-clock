@@ -1,0 +1,85 @@
+{
+    "id": "splitClock",
+    "name": "Split Clock",
+    "description": "Big clock with heavy hours and light minutes, no colon",
+    "version": "1.0.0",
+    "author": "local",
+    "type": "dashCard",
+    "capabilities": [
+        "dash-card"
+    ],
+    "component": "./SplitClockCard.qml",
+    "icon": "schedule",
+    "dash": {
+        "card": {
+            "title": "Split Clock",
+            "w": 2,
+            "h": 2,
+            "minW": 1,
+            "minH": 1
+        },
+        "options": [
+            {
+                "key": "hourWeight",
+                "text": "Hour weight",
+                "type": "number",
+                "def": 500,
+                "min": 100,
+                "max": 1000,
+                "step": 100
+            },
+            {
+                "key": "minuteWeight",
+                "text": "Minute weight",
+                "type": "number",
+                "def": 250,
+                "min": 100,
+                "max": 1000,
+                "step": 100
+            },
+            {
+                "key": "padding",
+                "text": "Padding (px)",
+                "type": "number",
+                "def": 28,
+                "min": 0,
+                "max": 120,
+                "step": 4
+            },
+            {
+                "key": "gap",
+                "text": "Gap (% of digit size)",
+                "type": "number",
+                "def": 4,
+                "min": 0,
+                "max": 40,
+                "step": 1
+            },
+            {
+                "key": "tone",
+                "text": "Tone",
+                "type": "choice",
+                "def": "primary",
+                "choices": [
+                    {
+                        "value": "",
+                        "text": "Surface"
+                    },
+                    {
+                        "value": "primary",
+                        "text": "Primary"
+                    },
+                    {
+                        "value": "secondary",
+                        "text": "Secondary"
+                    },
+                    {
+                        "value": "tertiary",
+                        "text": "Tertiary"
+                    }
+                ]
+            }
+        ]
+    },
+    "requires_dms": ">=1.7.0"
+}
